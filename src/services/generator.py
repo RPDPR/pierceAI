@@ -35,8 +35,8 @@ class PierceGeneratorService:
         font_size = int(min(w, h) * 0.10)
         min_font_size = 18
 
-        top_text = top_raw.upper()
-        bottom_text = bottom_raw.upper()
+        if font_size < min_font_size:
+            font_size = min_font_size
 
         while font_size >= min_font_size:
 
