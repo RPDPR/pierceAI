@@ -67,4 +67,4 @@ g.p
 * **Text Engine:** markovify (Markov chains algorithm)
 * **Image Processing:** Pillow (PIL)
 * **Asynchronous I/O:** aiohttp & aiofiles
-* **Deployment:** Docker & Docker Compose 
+* **Deployment:** Docker & Docker Compose
