@@ -1,6 +1,7 @@
 name: Deploy pierceAI Bot
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - prod
